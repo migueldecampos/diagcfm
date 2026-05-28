@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying paper."
+title: "Diag-CFM"
+authors:
+  - family-names: "de Campos"
+    given-names: "Miguel"
+  - family-names: "Krebs"
+    given-names: "Werner"
+  - family-names: "Gottschalk"
+    given-names: "Hanno"
+preferred-citation:
+  type: article
+  title: "Generative Inverse Design with Abstention via Diagonal Flow Matching"
+  authors:
+    - family-names: "de Campos"
+      given-names: "Miguel"
+    - family-names: "Krebs"
+      given-names: "Werner"
+    - family-names: "Gottschalk"
+      given-names: "Hanno"
+  year: 2026
+  url: "https://arxiv.org/abs/2603.15925"
+  identifiers:
+    - type: other
+      value: "arXiv:2603.15925"
+      description: "arXiv preprint"
